@@ -1,0 +1,1565 @@
+{
+  "extraction": "ckw-collected-semantic-v1",
+  "sources": {
+    "https://www.youtube.com/watch?v=Xa6oq0iANWg": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/170814 Traveling CEO- How I Make Money & Travel the World.md",
+      "sha256": "a690d812f4092628009123af34813dfb0c56e506bfe6770014a66128bac56508",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=vbMQcjG_ILo": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/170824 This is why you can't sign any client.md",
+      "sha256": "31b811df259c1909ceadceb2a16f0a21c7eae246de9c6b91c8dac3f12266cf1e",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=b-1aPptrBf0": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/171210 How To Close A Social Media Marketing Client With Cold Calling.md",
+      "sha256": "0e967b399472c6856e7846e698448129396f5808e1938878ffff61ab3c90562a",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=UNX3U-PBUYc": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/180222 Introvert CRUSHES Cold Calls + His Advice - SMMA.md",
+      "sha256": "2273e5fae854b1b56ca4397116093de7248d230c9db6479a7e222adbc9b00f26",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=O1utFYvMiZI": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/180401 The Best SMMA Niches Revealed.md",
+      "sha256": "0f8a2fe31ebbfc86d32d4910143774c63f0e819bb93ebb9f1e2cf42cb07d2a36",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=KlJ_rnbKLw8": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/180415 Business Trip To SMMA Client - Vlog.md",
+      "sha256": "993766f5c4bf822d3affd4ddaf6606e950c6e12fc8245772053696fe9df93896",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=dBqFkf51PS8": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/180527 Signing Potential Client, Getting 2nd Phone & Suprising My Assistant - Vlog.md",
+      "sha256": "5b4c7ee41b4d79a2a33b4dd1be69632057948cc397c9e4ec3ebab244d32dd8ac",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=E1cTTe0y1kU": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/180617 How To Build A $10k Per Month SMMA In 30 Days.md",
+      "sha256": "cb9478e6393ea4c945d67b9743c3631cddd03009a09a1fd657bedc2f80ab482b",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=-LiKqnwo8uc": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/180701 HUGE Business Trip To Germany For SMMA Client Vlog.md",
+      "sha256": "fcb226a463024ccdd2e8d60ccee6d9cda76f43903544526a96675f9118fa16f3",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=o6HdhFViPO8": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/180708 How To Sign 7 Figure & 8 Figure SMMA Clients.md",
+      "sha256": "1e94485efdb3ad1ae0c4395e17e75ad7784145a8a7c5310e4b6feadb516f31a3",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=RADUxVvk5_4": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/181021 How To Sign $10k-pm+ Agency Deals (Client Interview).md",
+      "sha256": "b40a2dbf27816a170853226d709462c2c8f739a092ea82ed35ad087aea6af7e4",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=vI_LEpP_mfQ": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/190120 Why I Vehemently Disagree With Free Trials For SMMA.md",
+      "sha256": "d459fa63f2a4d7eec11d5ee8575b415ef661dbd3b81666bfe40554407ace076b",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=PaPR43-Cjlo": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/190303 The Fall of SMMA- Honest Truth On When It’ll Die.md",
+      "sha256": "298afb56f900dfbc3d182f97653324850ef8aafc0f3af0fcaae04bc4d07da737",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=O2UhNx2YdF0": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/190324 Six & Seven-Figure Agency- What You Can Expect On Your Journey.md",
+      "sha256": "79ea9ba4e16a8decf1a30f5c08870fa5bc7aea2721439eb06cec65e98141f94d",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=kgCvRwL_208": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/190409 Is Running An Agency Harder If You're Young-.md",
+      "sha256": "f4d2a3b3ec9ec03cd883139af8f2267d606cf45834eb5087a8698909b8f12b47",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=DvyiY3So5Rw": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/190417 Best Outreach Method For SMMA.md",
+      "sha256": "bd615b8aebf1763a1f8c60b9588419aa85b0b110913ddbf12a603d9b950d90d6",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=lGIGcWOEPjY": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/190507 Capital Allocation For An Agency.md",
+      "sha256": "75a63c4f540267c7a0718f1b2c20d005b3a61e5500df09295d2a0eb20dcb8e03",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=1zYZANt1fHo": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/190512 The BEST Niches for SMMA.md",
+      "sha256": "9f2e70584341177d3bc6878627ab642f9d2ce3ed1fdd08760e951651dc79ae4c",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=jrYqenHlJ0o": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/190519 The #1 Skill A 6 & 7-Figure Agency Owner Must Have.md",
+      "sha256": "762cd2a9b876d4400d488fe7e0a069d834ba55c1cacf424226434d0649882c07",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=-JlX497vpiM": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/190526 Why Business Partners Are Stupid If You Own An Agency.md",
+      "sha256": "77b164cd9d352b8a3d96e4eb85e6eed4ba1f607109d474e3fdbccca6b7ce1aaf",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=RGbYOVReGdU": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/190901 How to Invoice Clients For Your SMMA.md",
+      "sha256": "ef9f0a14daddcc093863fa5f4878c4adf1a08ad92caee95a31ad7e03c2ebb1ef",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=wE_jppMSjew": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/191202 IAG Media Client Interview- Success, Spirituality & Sadness..md",
+      "sha256": "dc5bda83c850b02a9f84b68bcdde26a9561d007d67e2b3633e436e17895667ec",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=pHDjR5V4KY0": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/200202 How John Danes Used Agency Incubator To Scale To $18,000 Per Month With His SMMA.md",
+      "sha256": "8e394cec02a7f8ded371d52e71be6f54810157f7b40bd6bcdc1dd6c07c0e4acc",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=KXFSrilQFao": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/200205 Day In The Life of SMMA Owner 2020.md",
+      "sha256": "5d50accdd82675e322e61a4f317eac3929d1ab5155ec83f15755a01893dcc118",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=Hi6MDAEDX5Y": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/200219 I feel VERY disappointed... (SMMA vlog).md",
+      "sha256": "6ff09e5e12055576fd35c4becaece32eae1910edd25fcb8ab3bf8ed33299353e",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=xyDfRNYrw1c": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/200226 SMMA Owner Day In The Life VLOG - Sales Call & How I Got My First Client!.md",
+      "sha256": "9cf9edcfb6835d58d45a30a90196a89b96cb7359f4c377f7f83dea7be5c2eaa1",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=PX0jhgEfRRY": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/200302 Social Media Marketing Agency Guide (Beginners).md",
+      "sha256": "44061bdeca9ad60e5ff91479bbbaa121f014aae5423f5aef7f20f13534bfc0f3",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=1fzmjNOlK8w": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/200305 that was a BAD sales call... (SMMA Vlog).md",
+      "sha256": "897bf9d72a547f179d4d9300ab203e09f3272570f436e96a5a12b2d093e9b899",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=InBV1RHUH1U": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/200310 The BEST Way To Get SMMA Clients.md",
+      "sha256": "849591024278641405c23414694efbfbd77c9acd1fc92bc7fae3f9a6d943cfc6",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=uIhaNOZ2KAM": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/200312 How I Built A $10,000-Per Month SMMA In 30 Days.md",
+      "sha256": "3a00b6be31559c79ac7dfbe529bdb5d0720d36dada6f4a25622285104c3ca364",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=FVXXux2rn9w": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/200315 Six Figure SMMA As A Teenager (Agency Incubator Student Interview).md",
+      "sha256": "f13d2df53a15d106686c57848fbbe2dc0af7bd419ea4c87b214e8ecc3b381b34",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=xU1xuH3sNBE": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/200318 Corona Virus- SMMA in Crisis.md",
+      "sha256": "06709b388daf3c19cff45429d526bcf020e973fc0e8148e4e65be77adb089ec9",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=4VviW-pC11Q": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/200325 3 Things I Wish I Knew When I Started SMMA.md",
+      "sha256": "00b94a9788bc369a23c1f0521fb0397fbaee455019bbc3544898a1b5e66fec3a",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=XaMF9cYCiEo": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/200329 SMMA- How To Make $7,000 A Month With Your Agency (Agency Incubator Student Interview).md",
+      "sha256": "2f2567978870c7156b5f88249ee75018d0b255eeef200cf3fc1c07b6da3da64b",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=y3IN0rYSHPY": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/200420 SMMA VLOG- Closing A $12,000 Agency Client.md",
+      "sha256": "20f8f4529ced39cfa70d63525dbbdbb927bbf3e26db9abc9e1f96b5a40abaf07",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=oXyvaI3uHhw": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/200427 EXPOSED- What It's Like Being An IAG Media Client (Interview).md",
+      "sha256": "b909bbea5e5a450313862410d4609c79c755190d546cd3be31f546d1abf69f4d",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=KpJW8yyxNk0": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/200508 零成本启动你的SMMA.md",
+      "sha256": "195a7207358591ef20c79184ff98aa613e9723f0d32713024e6948b29b376be5",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=p1cF_VVyG-Q": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/200526 Closing $80,000 Of SMMA Clients In 72 Hours.md",
+      "sha256": "16d977b351ad2cb10b73c4856112b71c89b17cf12b2b1191be8bbda32ffd38db",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=mR3XNMANIIA": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/200608 How To Find A Media Buyer For Your Agency (What I Learned From 150+ Applicants).md",
+      "sha256": "bf1727925d24c32f078c8b892fd0e8729a0725e670932c585d147128e869a645",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=alD1PJyP0Ao": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/200611 如何在2020年打造精品代理机构.md",
+      "sha256": "7042e50f20412959694c6486a30a077950439dfc7ba078995b6a6afd2b0206d7",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=wWbjo3YYbWk": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/200709 2020年三大秘密SMMA利基市场.md",
+      "sha256": "46212eb6850c2977f026e9daaf5db5235b87353861dca123027e6cab29de9371",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=btU3Sj9dbxQ": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/201008 3 Books That Helped Me Build My Agency To $50k-pm.md",
+      "sha256": "0672c18440078cdfe4d8480541d2d62bf01ffb5a0355bb572032fea2b665464f",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=-kteL5NvsXE": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/201105 10 Step Guide To Starting An SMMA In 2021 (BEGINNER FRIENDLY).md",
+      "sha256": "b9e3fccf1297feace94b41c1bbaf50166937a4726cce10f80acfa614baf0be0c",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=JoYVaI6HiF8": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/210121 End of SMMA-! iOS14 Update - What It Means!.md",
+      "sha256": "16839ec7d3644b2bdf87d062a98f9167fb66bf656abd5025edcb966dce32c4db",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=yi6sCGmIbf0": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/210401 Day In The Life Of A MILLIONAIRE Agency Owner!.md",
+      "sha256": "7989caa4f6f5784de45d70684c86081c3568d65d67c1f4d21712ab3b985dcfbf",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=VWn-wDJIzPg": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/210619 Closing A $12,000-Per Month Agency Client -LIVE Footage-.md",
+      "sha256": "3ab3f65865c3c48a532106980fd2ce5f88808c43182a7a0c60c6b6d0328b97f1",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=s6UfI7FsxMQ": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/210722 SMMA Owner Day In Life.md",
+      "sha256": "6a0beae20e5c61254872dff9ac00b7a58ef0432784d31517058e8beb42c0ea2d",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=Jvkt5UhmxHw": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/220315 Best 5 Side Hustles To Make $550-day.md",
+      "sha256": "b5220401964ac3afeef1edf40d86f124df72af460f48c46ad37d179792f6a14c",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=LXb87J672u8": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/220816 17 Side Hustles You Can Start In 2026..md",
+      "sha256": "9f46d345a93f4f4028af2413ab1e868e737e0c7a6bc0a0d6d82a45cefd02b1db",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=6KB9h-FcD8Q": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/250416 Laziest Way to Make Money Online In 2026 ($100-day+).md",
+      "sha256": "8010992c65321e211800cb3f67da5e3d7ea0b53a6801653a4f1118aab4a04fce",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=x5n0nlnTTm8": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/250528 How to Escape the --Rat Race-- Without Quitting Your 9-5.md",
+      "sha256": "2966637737e0cc401fdb1d446f966389508650f91c790d6870e53508ad415f7a",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=OImjfwCujYo": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/250709 Making MONEY Online is a VIDEO GAME. Here’s how to WIN...md",
+      "sha256": "e346de0e064e313030e07fdb02be5800991eaba3de748b81fe73d2e35b26ce44",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=US47EpxBVHk": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/250716 Build A One-Person Business As A Beginner (From $0 To $10K).md",
+      "sha256": "6d8930ff8fbcf67fce19190160db26841b0d494eea8f637b178f8249d0faf82d",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=0jk1zGhHb-g": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/250807 复制并粘贴此策略，在线赚取你的第一个1000美元.md",
+      "sha256": "83c3e5f58f792c272f555a0f1db2d308ffa25954273a9b87563c84e0298a75dc",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=A-yBamfrXQs": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/250813 复制这个方法，用数字产品每周赚2700美元.md",
+      "sha256": "77433e19d77582df8350cf4a1387fed3a8269204cb885d6cc027a0b49ba655e5",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=G3kpTqTEAJU": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/250820 The SMARTEST Way to Capitalize on the AI Gold Rush.md",
+      "sha256": "366e93f1f82a61fca452351b4ec2376546c09058ada140e7bfcec6b9025cb29d",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=_67MWD7XW9Q": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/250917 Laziest Way To Make Money With AI ($373-day+).md",
+      "sha256": "a8f4fcf64fcc27df2f7e65f663d2db99e8e244a0c959c097eed693dadbb2395d",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=i_36dg1t0e4": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/251105 These 3 AI Businesses Will Make You $373-Day (With Zero Employees).md",
+      "sha256": "01eae41f69a8063bcf1f8844ef7047668b5962496da7ec776402854c610daf9e",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=eIvHH8qQOfc": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/251118 How To Start SMMA For Beginners In 2026 With $0.md",
+      "sha256": "40ef6d40a2c5703bd304c3fccfaef97b79a2f267a294406d332a10b2aa935c34",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=Mp2i27w8KPQ": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/251126 Copy & Paste THIS Strategy to Make $13k-Month with AI in 2026.md",
+      "sha256": "855523a2fe25d2719370898e05602b9e321c515ee8d3be52f0972a32cf5e678e",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=HXgbEMBhRx0": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/251210 2026年最省力的单人商业模式（日入100美元+）.md",
+      "sha256": "e38839175ab22ba18cc8f65be2b9b4fc07bd3c36248ee80aee0b1d1318e5ff1e",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=pPpb4t2eV2M": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/260317 Best Online Business to Make $10k+-month In 2026 (Beginner Friendly).md",
+      "sha256": "7b56dbebff280642963ad6765f3fb066a66d8f424db9bc3c377fb2bf3ddd7bb3",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=DZoeGR_tatA": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/260709 5 Proven Ways To Make Money With AI (No Experience).md",
+      "sha256": "01c735de5647a4a7460ded25d96436223d14b0b725d7390c50ce13dfcc69748a",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=wtDDjBOfTZo": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/260722 ⁠Give Me 26 minutes, I'll Give You 10,000 hours of Claude Knowledge.md",
+      "sha256": "c2f8061195bd192109cb6f75cf33bc40e7dedcc634542c980ddace22901206c9",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=q1g65sjQI-4": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/260730 The Best AI Side Hustles To Start In 2026 (No Skills).md",
+      "sha256": "ed14bea1e6b08ba05e7a5cdfb95d9d9d6f2c7f4da89d3bbfe4b712f83e33ae3f",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=w-lkP9XcZfg": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/260818 Give Me 28 Minutes, I’ll Give You 10,000 Hours of ChatGPT Knowledge.md",
+      "sha256": "4ff39e065b9d8b161bb066c54255896198c4fc16754b73900b6de588be49fe90",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=_FGrUBi7Zno": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/260826 You're Not Late (Yet)- Learn 98% of Gemini in Under 26 Minutes.md",
+      "sha256": "3a03a7c03d78138a25d2ab0d11844761cdfe0badf9148c34feea913183b9a2c8",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=z0Zg66iNeS0": {
+      "source_path": "youtube_transcript/❶ 视频转录01 在线创业与赚钱/260906 一起开启日赚373美元的副业 [限时回放].md",
+      "sha256": "b1625683c79474ce9996331e094e1d7ec5a4946168a879c1a4e8d055e10fcca8",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=VfHsktZ-Yek": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/161015 GETTING DOWN TO BUSINESS.md",
+      "sha256": "39b1ecfc3bc68e13770d26da44da7b037f4e6d1c0aa9b225c477cba2a56334c1",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=3CfCIHAgnjQ": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/170806 3 Books EVERY Entrepreneur MUST Read.md",
+      "sha256": "234c0fe1f489452157bb807f927b766ded6f7d2ab23f94c0cbea93f6929a2e12",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=5sOWMNkVHls": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/171016 How To Be A Successful Entrepreneur In 2017.md",
+      "sha256": "4938753a021a4e25f2f49664502560af28b81b3985b4cc5ee4d98a77364cedf7",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=LTF--p_PKOE": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/171023 如何保持一致性（创业者建议）.md",
+      "sha256": "0895790c052e0305c82552f2153db650e6266f7f1cbfa3174de035ef99f2e34f",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=i13CpbwAGXE": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/171120 How To Say NO (Entrepreneur Advice).md",
+      "sha256": "fa4e436362e4f1ab0e348234c4bed3c38ffd4049570638ce5a964688079e83e2",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=RDDoDLk5e9s": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/180302 How I'm Going To Be a Millionaire In 2018 By Breaking The Rules (Don't Try This).md",
+      "sha256": "7d287f315bdde6cc84b38330ad8a71634ed2de7bdd390a694e74325521b77d2a",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=-yNonrxN6ZA": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/180308 Why You Should NEVER Take Money To Start A Business.md",
+      "sha256": "06536184e0844f3ef42a0fe7dfc84418f48b1cd6ad10ccf2797eab917e8c5ec8",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=A1kYoIJTPhU": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/180406 How To Get Your Parents To Believe In Entrepreneurship (QUICK FIX).md",
+      "sha256": "6dfa9717170b80cc7aad18cd6b67bbd7e61fa5bf9baaf0a3442ecea56dd55c00",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=w_JHTwQqths": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/180408 Why Money Won't Make You Happy (From REAL Experience).md",
+      "sha256": "5b84b76b89159d4ec4beacc405b96822ab10e72aa1f7a11121fde4729d496d82",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=R6bUxOXqDts": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/180429 BEST Business To Start If You're BROKE.md",
+      "sha256": "35d76a2f6d5c5553b00a8811c94f546f43dc06f3f46a056278b89519271b9607",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=zaG3O7MzImc": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/180824 Graham Stephan vs Odi Productions vs Matt Loberstein vs Iman Gadzhi (BEST BUSINESS MODEL IN 2018).md",
+      "sha256": "6e204f1a5ce32727380feb7895155c3abc28e6791a192b57191c853ce9f4abc2",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=5I5GpPIBsPc": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/180926 What I Learned Making $123,000 Profit In 31 Days At 18.md",
+      "sha256": "fb54f0bdb475103c16ec6c80ecf4c18a8c4e0161a0535cc70014eac22b75716c",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=EQ8cSqNcTQA": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/181213 Why Variation Is Ruining Your Business....md",
+      "sha256": "6cfa90885799da3ce6cfca35b5e67d21aa0e873a1a658f94b59c5067419b079a",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=jxMipGSH4Ro": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/190113 Are We Still Business Partners, Thoughts on Psychedelics & More! (Q&A With Bob Van Buul).md",
+      "sha256": "344089482f13fcd42611704c44ed8164d072ad88cac9c18102b772f85b7fc720",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=3J7SPXCkhKE": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/190210 My Top 5 Pieces of Tech (For Entrepreneurs).md",
+      "sha256": "883503f3eea48fb9b80aa9b78bea4b9d29581b14c61776867e7c80eef3e1bdfe",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=oGoQHb_r5bM": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/190216 What Does A 19 Year Old Millionaire Spend His Money On- (Justified Expenses).md",
+      "sha256": "d5c69c0cf68c7b4bbd6336ef70624901a78061eebfe9bb0510a5a5ff7847e77b",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=ciRe703DVC8": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/190326 Dream Desk Setup- 19 Year Old Millionaire's Office (£15,000 Upgrade).md",
+      "sha256": "a004eb64f8359e01e73d4f22e8fec4dd665ef9f7f5979b1af54eea1426c7ce12",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=A2WWkQBpyFk": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/191117 MILLIONAIRE Habits (Freezing cold showers--).md",
+      "sha256": "3e4e332f059ebed8a9f67cf8ed0f7cf26c18bb59085d77945460bbbea419059a",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=CiTBMBSV6zg": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/200511 我十几岁时犯的5个金钱错误.md",
+      "sha256": "8b67341095a424e4da412c929b4b47560afd21d5d9293488c72fa381a78495ff",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=GlLCA9dArZ4": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/201015 From 0 to Millionaire at the Age of 20 (SHOCKING STORY).md",
+      "sha256": "2522ace59a54baaabbf8fa13b62cd6214f747873c4d46620ec622246a9f212b3",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=B6ni5HXh0ms": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/210218 RICHEST PERSON in History Shares 3 SUCCESS SECRETS - Jeff Bezos & Iman Gadzhi.md",
+      "sha256": "a0c4f40e6dff706a1d497a7f6c565e779ea97ba9bf3f0712c5922f3845ca357b",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=6uYoXBzoIJg": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/210311 WARNING- Why I’m Investing in Bitcoin!.md",
+      "sha256": "3c61ca5c3776a7dd005485f6db13228953d90bd42ffca41a7179097fefc51757",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=CG_RhXE2Kj8": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/210408 Things Rich People Do Differently!.md",
+      "sha256": "1f95d838c9810f96d2513fa018714223f77e3f6c59a019282e34d8aff5e85e10",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=4UV6EuyJ5JI": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/210520 ASSISTANT Exposes Millionaire Boss! (Q&A).md",
+      "sha256": "db0a67a051e0fb2ba3b8ef4020ab09b49e980b270c1c20dd331756ee322c8844",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=u7xvwvtURfs": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/210708 7 Habits That Made Me A Multi-Millionaire By 21.md",
+      "sha256": "3ff9668ad6ec9b358281d86911ae7ffe1f59c7cb455209e017d22c6098e94292",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=X4cFHQUFg38": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/210812 22 Millionaire -Realistic- Day In Life.md",
+      "sha256": "523249530336361d013cf92aeed1db47eb45154c8fa6460d1c52d8a2a10626cf",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=TOy7X-DDywU": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/211118 Life in Dubai as a 20yo Millionaire.md",
+      "sha256": "2e0d40f31864773149c8062026b02c8020bbf7d1362824bbeb1f441e65060927",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=c_VmGubnFB8": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/211122 Spending as Much as I Can In 1 Hour (MILLIONAIRE).md",
+      "sha256": "4d5121acfb1b0b3b183bdb2b6bc20f674fce18ecb487e9331cfdd4e386c86b6d",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=nV876GRLOa0": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/211202 Day In The Life of Multi-Millionaire Online Entrepreneur..md",
+      "sha256": "c50f177f4433aac5632ee50fe64da4be96e953d9878e48f7bd6a7549407507f9",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=wSkno1bg3Uw": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/220329 3 Habits That Made Me A Millionaire By 18.md",
+      "sha256": "85253ca6e3ba3e5abd95ff25dec354c61ca97ca7eac0d09ea8e29084ab395e30",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=XVQpeC8G8No": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/220412 实现被动收入的4种方法.md",
+      "sha256": "286cc6717f64bdba3545942e73510f52ba5d268c076e40a12124d3282b7cb5d6",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=BOhnFkgt5Xs": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/220524 The 7 Millionaire Skills I Wish I Knew At 18.md",
+      "sha256": "b2cfea6138edde174567d4962f7de2e127b6efd4a39a9f41aed91f980dc19f7d",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=EUtv_2h-rVE": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/220920 4 things YOU should AVOID if you want to get RICH.md",
+      "sha256": "09e37976956fe78aa2cea5ecebd1a05a661925a3ccc86f46f01d409dc55c2188",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=GM9o9qtT0JI": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/230215 5 Habits That Made Me A Millionaire by 21.md",
+      "sha256": "4ee3c7758254487ad0a8013faed31fa82c07b1af22c155fe869b662090b8a552",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=3xC-JZzEeic": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/230404 17 Money Secrets To Make Your First $1,000,000.md",
+      "sha256": "b4b5e41560d9901a829026776b0f83d54e9cf8bac94d5e522f396d79077aed91",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=1-izXBhkiHw": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/230613 7 Principles For Teenagers To Become Millionaires.md",
+      "sha256": "3e99deb43b3b986e8e48dbe2ab8d328d890d2be646e33dd6b15bd58708203add",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=iNdBtrcFlCs": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/230822 How To Get Ahead Of 99% Of People (7 Millionaire Traits).md",
+      "sha256": "2b4e14f51bf4f52f87d0af27bb2e5d40fddd697a275357022c5f37a4c219b94f",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=NLurcfsEuPs": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/240305 watch THIS if you’re tired of being POOR & it sucks.md",
+      "sha256": "6994c296d955148a8d02a873180a9a76552055b8091e0557104bf7b44f326457",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=uCjcc1TXk5c": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/230606 这样做，学生也能月入一万.md",
+      "sha256": "ec74e0fc9dcba1d7c88d4233e74a00e3002044ae5b334e2dd1977ed30a76a334",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=H7XTE9Yc7XM": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/240416 The 5 Money Principles that will make anyone RICH in their 20s.md",
+      "sha256": "869ffccaa652340899a44eef6e52e539f58ddfd5b32c7deae62b41e899457b91",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=Qe11oa_88ZI": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/240827 You’re scared. Don't worry, I am too.md",
+      "sha256": "a96f8e51c3d54e8ea63d8a161110b6a40bb284f844a86ac2feae18d69dc5b576",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=XXRyu-9tszQ": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/240924 Brutally Honest Truth On How To Get Rich (In 17 Minutes).md",
+      "sha256": "916195f75f096cdb5af68672a59849d82c2396bcd9b586de3a7e4c4eb053bc10",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=-B96nN9N6rs": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/250330 How to succeed if you’re ambitious but lazy.md",
+      "sha256": "08d63f464b6a741eee2495ae3815e65839daca0f7125ada397d479eea6a3de1b",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=AqTbTxC3R60": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/250507 你不是穷，只是缺乏这些技能.md",
+      "sha256": "e589ab1359cb7d44f82810a75efcfc70afcc6cdaa8b48f22cc5e37f81a475d47",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=SOkYlgDsMDQ": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/250514 it took me 25+ years to realize what i'll tell you in 13 minutes.md",
+      "sha256": "282aedd41a3275ad3b1782afe39d90ad8a22082fb7fe7590409ab53c9d48d8bb",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=Qw5JcPUATV4": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/250604 You're Not Behind- Why Everyone SEEMS To Have More Money Than You.md",
+      "sha256": "168fc45650dd2e4860799f9a06ba224900ccb1309687c8109bccb0df458b1224",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=c0rNGr5ztR8": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/250702 I Bought a $75,000,000+ Business.md",
+      "sha256": "d3515230810c0a90e6a33c548e178b9c3ad015a1ad75c7f02fb582505351ff34",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=TMiBSmts7hU": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/251023 If you're trying to get RICH and in your 20s or 30s, please watch this..md",
+      "sha256": "633acea5dade782f1199c15df5896bb6a68ac8570622a0f2161f0b21492d02d0",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=pcWp2vAC5N4": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/260203 The Psychology of Getting Rich.md",
+      "sha256": "ca0a00c12f6aa1cc5e5c6a68ace8b70c1ac14076171815589150fe647730d7e8",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=O6DrQJ5OOlU": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/260401 How Using “Dark Motivation” Made Me Rich.md",
+      "sha256": "877159f537b92031580861de988718f92638d9e3ba9d15a3603ffd47e51c3495",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=NqPHDrQwiro": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/260408 Give me 16 minutes and I’ll brainwash you into thinking like a Millionaire.md",
+      "sha256": "4ae78e7011f4ec0b68f6b7d1f8bb5ca3e3fe3b684eedf28ccf04c233874da462",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=yjFqaRvrqpw": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/260624 Give me 12 minutes, I'll open your eyes to how to actually become rich using AI.md",
+      "sha256": "3dd0acb1f3eccb50609574e8a157d82a0830e458d0cbab429de793e15f2c3b95",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=YZ6OyZKrRh8": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/261012 Revealing My $5.4 BILLION Bet....md",
+      "sha256": "92a9d6bf421e781a1eb0008a8437a62022de9ca943df4c6ad2444acd88b31441",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=WO-Gl6-6gLE": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/261015 打造十亿美元商业帝国的真实样貌.md",
+      "sha256": "baad35fa9b8f0d24496e11b7e485e0dda41483c6bd1ca20e49f4dc932d85cca3",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=LqCPwQ1IcA4": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/261021 给我 24 分钟，还你 1000+ 小时的 Claude 知识.md",
+      "sha256": "d3d05cd8ffe9895606efbf33248fde45c4ef00704434b88b06d0e44a809db6ae",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=qPr-u_ToGxk": {
+      "source_path": "youtube_transcript/❶ 视频转录03 自律效率与成长/160511 THE POWER OF EFFORT.md",
+      "sha256": "e0b59031da38baf2d47b0ebb5fb554bf852aa865baa03742df7bdc6f4fccb39b",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=Ph1121FJjNs": {
+      "source_path": "youtube_transcript/❶ 视频转录03 自律效率与成长/160815 EGO IS THE ENEMY.md",
+      "sha256": "8c02431c21b20559dcc3d8709b442db5744eb600fd5b11ae5279a3678d043a9c",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=XB7FCyOftgQ": {
+      "source_path": "youtube_transcript/❶ 视频转录03 自律效率与成长/160820 MY OPINION ON SCHOOL.md",
+      "sha256": "b932f5d2942968fd1b88d0e012963a7399c21b0549eea0f225fdcf9d6849f989",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=VtQjAI51ObQ": {
+      "source_path": "youtube_transcript/❶ 视频转录03 自律效率与成长/170329 I Dropped Out Of High School (At Seventeen).md",
+      "sha256": "fe89f80b2f1e4fac937c9fdd7f7fceda4bba78187ceda20408bfe5987003bcd0",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=RDfPkG6O_NM": {
+      "source_path": "youtube_transcript/❶ 视频转录03 自律效率与成长/170925 How to Think your way to Success.md",
+      "sha256": "789483094c28825ec33b65d1b2ca3d02b9050f47a552b52e15520a946175a25c",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=raxHgBI68xo": {
+      "source_path": "youtube_transcript/❶ 视频转录03 自律效率与成长/171207 17 Year Old High School Dropout Moves Into His New $5,000 A Month Apartment.md",
+      "sha256": "307e2d8474f139a1fd2df8a9f48782553f5975e939c4e87c2104c23d3ad21b24",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=PDFeatuQh84": {
+      "source_path": "youtube_transcript/❶ 视频转录03 自律效率与成长/180506 3 Step Secret Formula To Get Success QUICK.md",
+      "sha256": "525af840f590db0482a39a963d650abd40d0ec873571094ac851106dba82ae09",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=eASIFh8SlBM": {
+      "source_path": "youtube_transcript/❶ 视频转录03 自律效率与成长/190310 How To Win By Focusing On The Customer (Jeff Bezos Principals).md",
+      "sha256": "60c78280b503969c4f2686235c22c87dbe80e94ba0a8b735f8de667594a2f25f",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=-qUmuKD6n0w": {
+      "source_path": "youtube_transcript/❶ 视频转录03 自律效率与成长/191124 My Secret to Success.md",
+      "sha256": "1ca6d9d9af652da96623c74ae88443e346e9ac6b2b96b0f56ac12dc93f94697e",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=jhET_KN_Mf8": {
+      "source_path": "youtube_transcript/❶ 视频转录03 自律效率与成长/200413 I Tried Dopamine Detox For 24 Hours.md",
+      "sha256": "9624c524a7bbc5e39723f87f8f49086aebad4f09906ecf432d3b4471f6ec01b4",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=SM0dqmHO0WI": {
+      "source_path": "youtube_transcript/❶ 视频转录03 自律效率与成长/200625 20 Year Old High School Dropout.md",
+      "sha256": "270067fd3a25217d1c582d0aa59652de6a8f6bb304e9170d549831b2b1d1ed9b",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=HtrA2AvL-tc": {
+      "source_path": "youtube_transcript/❶ 视频转录03 自律效率与成长/210225 7 Life Lessons I Learned in 2020 - Depression, Healing, Weak Men & Self Love.md",
+      "sha256": "d06ff5ae867d7c039fea168ed1a76987d8aafb6f5aa8f3a95d1c536f2d7fa82c",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=B6CjoCEhk90": {
+      "source_path": "youtube_transcript/❶ 视频转录03 自律效率与成长/211012 Monk Mode - What It Takes To Win..md",
+      "sha256": "ed532ed899ae484d5424f942ee73f9bf6c2c50e2795a2fac311222d13f5bba36",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=FrPT_I71A7Y": {
+      "source_path": "youtube_transcript/❶ 视频转录03 自律效率与成长/211230 Iman Gadzhi Shares Life Lessons.md",
+      "sha256": "a91bd91c666565edcc49fee198aa0dc15315fdeb6b69e5c26f03cd3a6206e0ea",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=l-WA6kCOlgU": {
+      "source_path": "youtube_transcript/❶ 视频转录03 自律效率与成长/230103 Multi-Millionaire Reveals His 7 Life Lessons From 2022.md",
+      "sha256": "f5a5e33851cf7b02a6b52edb940bc9342dd2a4037f4913b347a826cbfc3fbee4",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=4d9ZaCR6XXo": {
+      "source_path": "youtube_transcript/❶ 视频转录03 自律效率与成长/230111 The 5 Habits Keeping MEN Weak.md",
+      "sha256": "eb0b23febff2d7b0ac47ce3e120278a5887517b6f871fd8f9b1cbf6ec918b05e",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=NqDO5zOqnFM": {
+      "source_path": "youtube_transcript/❶ 视频转录03 自律效率与成长/230117 17 Life Lessons (I Wish Someone Had Told Me).md",
+      "sha256": "272fbec33fb5af8b4f08b185b902a158e6743e3e4c3c49f21c439ab9f377586f",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=Fg0UcmvMgIQ": {
+      "source_path": "youtube_transcript/❶ 视频转录03 自律效率与成长/230523 The Cheat Code to Productivity - Monk Mode Explained.md",
+      "sha256": "9354e0dd7913f0839bf5355d550f5ed368290f738f58c911ba0ea1a9cbda79b8",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=Eq6hoHywaM4": {
+      "source_path": "youtube_transcript/❶ 视频转录03 自律效率与成长/230627 The 17 Laws of Success.md",
+      "sha256": "350d59ea42be90b9c3f0b82e83da9926edb9c49dd13bdcaa8f5b81ed7df97c7f",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=M0dAK6IQsSk": {
+      "source_path": "youtube_transcript/❶ 视频转录03 自律效率与成长/231018 desexualizing your brain is the cheat code to success.md",
+      "sha256": "4af040e4c8fcf2084849ed57496f8a63aa9f4b86dddca0317f5040b4f3749f7e",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=sBP-03bEyG8": {
+      "source_path": "youtube_transcript/❶ 视频转录03 自律效率与成长/231114 7 Steps To UnFu-k Your Life.md",
+      "sha256": "05ff9858f420ac270a4e0970a3e7550f156d8c16a7dd96026276fc53edb683e7",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=O__3SD3X_U4": {
+      "source_path": "youtube_transcript/❶ 视频转录03 自律效率与成长/240103 7 Life Lessons I Learned This Year....md",
+      "sha256": "973fec3dc8374a36eaf2eef4fddd007fa9613f728ab3e630906bc8bfd484145f",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=6NWo15X7oK0": {
+      "source_path": "youtube_transcript/❶ 视频转录03 自律效率与成长/241211 Multi-Millionaire Reveals His 7 Life Lessons For 2025.md",
+      "sha256": "3553cae1612cb0360f54fb4c1c4cc8df46011887f5161da8d2b25a69507d3046",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=d1xFvRD2knU": {
+      "source_path": "youtube_transcript/❶ 视频转录03 自律效率与成长/250521 Unf-ck Your Life - 7 Productivity Rules of The Top 1%.md",
+      "sha256": "6dda7e7181fa2e5d3d5917b0a370da95db95236b6c56c9e2e0ce631114ffac49",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=HI-DtZ9WEIs": {
+      "source_path": "youtube_transcript/❶ 视频转录03 自律效率与成长/260218 未来亿万富翁分享2025年昂贵的人生教训.md",
+      "sha256": "1b49f5dd74694a2140bfc8b145fb0b4ef0cf4ce1fc3166fbd38cc599326fe612",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=bhmWna98Pso": {
+      "source_path": "youtube_transcript/❶ 视频转录03 自律效率与成长/260312 How To Become Unrecognizably Successful in 2026.md",
+      "sha256": "cf1deec635feeb66578c0d099591cb05c0b5d9ba786a67ea1dfd740af613253b",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=oapvt-AaFpc": {
+      "source_path": "youtube_transcript/❶ 视频转录03 自律效率与成长/260520 离开家乡（如果想在人生中赢）.md",
+      "sha256": "1877e90bae90eb0ae89f415d64f1352774cd4cf051b18cc21e3f876acc3c2410",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=_c2IJP8WEOs": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160213 16 Year Old BodyBuilder - Day In The Life #3.md",
+      "sha256": "94934b44b07da57911ab6b4d44b344041c9de4c5008379852b84aee7d3a56325",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=4a4sail9Fv8": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160226 16 Year Old BodyBuilder - Day In The Life #10.md",
+      "sha256": "0b5cb9c185bdc9e2238569c19e4a2890a46f6cf59ef2026295eb4404b2f5846e",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=LholqG9CcdE": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160227 16 Year Old BodyBuilder - Day In The Life #11.md",
+      "sha256": "de6bfe58cb60e2a953b8e957422afc9c1ffda8f93f32075f5259218c22f4a522",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=hpz5I7ZiD7U": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160301 16 Year Old BodyBuilder - Day In The Life #13.md",
+      "sha256": "570776a85e18c39e7ba14cbbab080abd8efcc226e1ec26d50328ee838e5302e1",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=4AMZWfwFhpE": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160303 Conjugate Method Ep. 1 - So It Begins...md",
+      "sha256": "1ed218e098b6f07ed97d69eeba886917c98d6a9092e975d25df3674bce3d2e2a",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=OWTFQhAmlIs": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160304 Conjugate Method Ep. 2 - Dynamic Lower Day.md",
+      "sha256": "abc5d7d64b2a53cc73df6d753842dfdbaa7b53c2a84b095bf3b3dd862c2a9303",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=9CUZ724bYw8": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160320 Conjugate Method Ep. 7 - It's Your Life.md",
+      "sha256": "926fb77b206a9fad71ceb211bd7944457d590cc69d2afcb4d5fea9c091af69b7",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=qsmb6NrZPg8": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160328 Conjugate Method Ep. 11 - Proud Day For Me.md",
+      "sha256": "b48bd531f61c43ea3ba48f82ed9ca322b019983f0bee5906156f1e7d58638c13",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=ELCz8ikfuTo": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160330 Conjugate Method Ep. 12 - I Was Not Expecting That.md",
+      "sha256": "5e4115cddf7318806abdaecdcfc23496ed29eddc94ebe0d1f6726e1525bbb2b9",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=yoNZ9tIdiZ8": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160406 Conjugate Method Ep. 14 - I Failed. Hard..md",
+      "sha256": "1bbbd4470aa2fa17ebc1f3dc2a6a9be431de42eaeee8b5bcaa32768d0c5ecf39",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=y3aL4zwYoWY": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160409 共轭法 第16集 - 我一直在自私自利.md",
+      "sha256": "0f41698fb9f6c3a5d2c497370965fc6c0110bb5ead96ee3f006bd7b146d0d32f",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=yOyZZsWsIa4": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160427 Conjugate Method Ep. 23 - I FINALLY DID IT.md",
+      "sha256": "c3db870fb6819527b4cac2415e4f132e7e6e5d967f78e81e70e99a79f0222713",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=MzT55dhK3ss": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160507 Conjugate Method Ep. 25 - THE END.md",
+      "sha256": "1ab5071be7144cd2804b2e2f60f6201e61a1d9a1b2cceacd2a58dc61b8d6b2fd",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=usceaAJ5kRo": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160517 为什么你需要加入Snapchat.md",
+      "sha256": "3046bddadc962e0b93c95d522c415aaa598bf4300b7ce0f7a012b9bd3257e07a",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=v8o-dmmnxdQ": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160521 #RealTalk- 你说你在努力.md",
+      "sha256": "5b05c29a9e4ce8547636f6aa4d2cf78ea7c97cfb028e20c1a351bc906fd210a8",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=jO03sgIETwI": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160602 I CAN'T BELIEVE I JUST BOUGHT THIS!.md",
+      "sha256": "a4a997397be6d6fad1e50d4937a8580e8a75452f5a75bcd0d18c4a1c3661eab6",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=BrD5591jNEg": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160603 #RealTalk- Why Are You Doing This-.md",
+      "sha256": "f71e8e23dbf6a9c5b79c6b75bfdc40e6dacbcecaaa6b7bb4831ea19fdac83636",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=FTZiKHjaL2Y": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160611 #RealTalk- It Is NEVER The Right Time.md",
+      "sha256": "ea9fbf41b4ee1a8466310f40cfb4022e9334472b7d27c8a4f9506d776065fb6a",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=2vZV6rc9WK4": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160612 I LOST SO MUCH WEIGHT.md",
+      "sha256": "5839efc944cea84a2659a34a34439ec920fa936d9744d82e759ff380f67a52c5",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=KTMxp37O_LI": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160629 SUMMER 2016 - A MESSAGE.md",
+      "sha256": "8b5194a0d6307b3058221890633d6c6483a2dfdc71a9c2da6669fc5d8e907b3b",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=gpwunvvlw7c": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160707 HOW TO TRACK YOUR MACROS.md",
+      "sha256": "5588c526a19db7ab3bd94dd66059967d75147f4f2ef1080f6b55fdcac3262e02",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=5QVU3jQHVA0": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160808 THIS IS MY MONTH.md",
+      "sha256": "5b613b791998de35cfc766d4157e7c69432cdbbfbb4a4a6b654b393fff4f02a6",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=IQ5PZgXVckM": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160810 BLESSINGS ON BLESSINGS.md",
+      "sha256": "edc9a939cdc4549e0a49a5242742784b3011996f90dacb0e079ec86c8beb52c6",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=5J_K9OwRkcw": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160812 NEW CAMERA-.md",
+      "sha256": "4e7f39b21c6b5cf899ea4a1aacbdd25ef30ba1aaf90b60e95af20b584b7bb0ef",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=VhsFoL00Lls": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160813 I WORKED FOR THIS.md",
+      "sha256": "d47d24c49737dba26139d8e01d1dd8f4c44d25420b247840c331a23c23ec81b5",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=uxw0-TNKyMU": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160818 ANSWER WITH LOVE.md",
+      "sha256": "8c106660b89ecb2101b9e1c704645d0236019cedc6343b6b24e18effa36b0070",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=pjeDNoR89UA": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160821 I CAN'T BELIEVE I'M DOING THESE THINGS.md",
+      "sha256": "db82433beb133c138bb7e38414917a07624e1be92a148964c5ea7086737ee69f",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=TG74YLLK05o": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160822 BIT OFF MORE THAN I CAN CHEW.md",
+      "sha256": "b9b58a4737f497c5bdfd429de38d32b60dbe6d6e27395c3449085d17ab2043d7",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=DRG0brK4vdo": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160823 YOU'RE YOUNG, STOP MAKING F-CKING EXCUSES.md",
+      "sha256": "bfe6185d208c2594b94255e068b83f06592859a59c693711a8bd597e26e39bcc",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=rEjjKqGRcpA": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160824 I'M NOT PERFECT.md",
+      "sha256": "199a6548a03f5d190ee4e0a30052d9f76d49b721ba3a2dccf567f585b63b8e0e",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=K9Nr0j5DXYs": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160830 Gymshark Meet + Lunch W- David Laid.md",
+      "sha256": "9f38590b62195d7cc55696215cfd6b065c47a7890c81d1dc18ca88db71977263",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=Pmh8y7qtEDQ": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160911 HE CAME ALL THE WAY TO LONDON TO MEET ME.md",
+      "sha256": "d65a509704dbdfe51c9196719d14dc0dfd15a1d1513d6fdd3e80c148a3ba2062",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=_qe17n_CiwY": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160914 A LOW POINT IN MY LIFE.md",
+      "sha256": "d8fefb3be02a37581512e0057aed7483f0d9bf8e4a8590d609fad995276a9228",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=-Ao-QVk7Atw": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160917 A NEW BEGINNING.md",
+      "sha256": "934f3581022aff6054f6011f45d18bd2e12b15af47d45c3f4cee764cf253716e",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=AqZ5vByf6yo": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/160924 I CAN'T WASTE THIS OPPORTUNITY.md",
+      "sha256": "08c43cacad79168d26aa64c32e342a484961450b5f6ead4c08dc89c1755cc9ed",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=hCc2s7QGRIg": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/161017 LOOK WHO SHOWED UP TO TRAIN.md",
+      "sha256": "83ae156bda749ae376b691136e0fc4edb361e98b750ab6eaf3d144a66a209236",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=UfBJuWNd56M": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/161023 THAT WAS NOT A GOOD IDEA....md",
+      "sha256": "b54c8e2e55c08f6f70d077b4f031b90b53217a14ee704bb9bfb4e691c0a0a5ad",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=yMFOv1S-8bg": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/161026 HOW TO MAKE A PROMO VIDEO.md",
+      "sha256": "a6a15e5729be3f4a3d0147a5b058ab0968ce6d522bb23b7dd11c4bfa3372d1de",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=t2Gnmi-9IqU": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/161031 I DON'T KNOW WHO I AM ANYMORE....md",
+      "sha256": "0ec3dd4ab84010979101380e5e2f6b1c832473c78698d4414b7866525a56ea2e",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=4cddmZuKGF8": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/161107 I'VE STARTED TO CARE....md",
+      "sha256": "9f7732d2b9e0c3c8c6cc6d0cd4610fb3f0c8a995484d9603952e9bb893b9129c",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=_MIBKV0rNDo": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/161112 i spent £1,500 ON WHAT-!-.md",
+      "sha256": "76fc29cdccd9ff8a0c509ac0b4a443fec91cf049aa711d54fcb85444affc9ed6",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=hixdh9gzuuM": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/161114 i party TOO much-.md",
+      "sha256": "f0a4db5d49caa597ec575cd11e8398eb11d9161e6205ce5fc3a3f660d26facb1",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=hviPndcXLlo": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/161117 it CHANGED my life.md",
+      "sha256": "56ae9e75a7fc2d603c9e7ffe9639509a9ce59ad3f4554718d0692367d0b8e9af",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=RfsFW5QFHNU": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/161123 i got a DRONE....md",
+      "sha256": "fd097f5fb82feddabbf5a5b75ba65d0e5ee4098e0d56c5abfcaf067333d172f1",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=jYnC8dGhGlk": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/161201 i'll do this for the next 5 YEARS.md",
+      "sha256": "3606bf995cbda548b09ee093fe5bdff4ba1ca94a62fe540f7bb16b9225cbeabf",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=RNbfo-o3uYg": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/161208 it's making me STUPID.md",
+      "sha256": "b76cb0b98fd0cccfb3f2de969d154d11ec454032848cf8f1b9be48a798f0e4b5",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=UlXlN27d9qY": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/161219 it just flew away....md",
+      "sha256": "a11d8578a329e76d5c605e274f7f6acf463b5c1227d38065e0ad6d5d9ad0a3cb",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=ok5ibkechWY": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/161223 i had to quit.md",
+      "sha256": "7be8ebd172af285750ccd2905dcbd005d1f1d8035bef3e93e66d58c3c858929f",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=1-vhwTKTyzA": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/161224 i got a TATTOO.md",
+      "sha256": "e64a839a9ebc96d11947ddd94e9036e9ce4502ac37748957c320909aef1a8341",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=La_uPKTgqLQ": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/161225 he put me to SHAME....md",
+      "sha256": "434401c16ffe5a13b1f84f390774cd9e57a838523d5ec28d0a5b35220390c817",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=K7Ib17qFBQs": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/161227 enjoying my YOUTH.md",
+      "sha256": "d8fd4081607e2cf033dadc5435e9d4a2bd65b4d73dbeb7d139e9a34d3ff0e499",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=3ryoSwg46Rk": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170102 they're HOLDING you back.md",
+      "sha256": "e8fa633c2668529842ebedc5bbcbb08a93b092eb1f2b0c3e5a4a536ee889d537",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=zbc3Fkbeeo0": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170104 i'm BACK.md",
+      "sha256": "4034774c7c6eccc0ef3b0a36e2b5df3fb6fe3b364613a0489f9e7c548fd16a47",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=OGarXXixrlY": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170107 the drone is GONE.md",
+      "sha256": "8e034a78e470fbb4b0a78ef3c25e69bc753d51cabf9cb126fad52c6733f71617",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=L3zl9A76KY4": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170117 HOW I EDIT MY PHOTOS.md",
+      "sha256": "86e7479b62a306e57ef1ae80c339057ce21d4aaca9e7a831fd811fc6da2b3642",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=Lk2U_X33I9Y": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170119 THIS night....md",
+      "sha256": "72155b56cfcadca47452631a345704aadba9ea4d4b5107d1eb313980f57751fa",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=ca3G1n8vbIk": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170124 making videos is HARD.md",
+      "sha256": "01746a89f6b1822c0396188207e9d7663dc4359e933c46ca3416809e2f62abe6",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=ixiGT2UFNcY": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170128 THIS IS WHAT HE BOUGHT ME....md",
+      "sha256": "2c9cf32ca2b7966e8b76ee302c093b20f3cbb404ba89f1ecdb51e42e11ba6245",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=aN4qN1yZ5T4": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170130 this made my cry (Please Watch).md",
+      "sha256": "9b86f5f13c8520011cdedd4e164fa26b2fdc66f83b1c0e60f5dba4786ace61d9",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=4FndFweET5I": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170201 BEST £20 I'VE EVER SPENT.md",
+      "sha256": "59548f3fb61330852fd83de830207a988467c754c13f3388d0d0a94814f2badd",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=KON8wYWDxIg": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170206 PROGRESSION OVER PERFECTION.md",
+      "sha256": "f15beabd8498da004d7a71214b35db6bee88eae0345ac2c598bc856c0dee3037",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=t9lu4yIv1jE": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170208 train with ME-.md",
+      "sha256": "d2cf1ccb1d1333a55404a784c448b19abe636dc0e1d9935e0430355133c9a30c",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=j_vMI6gWnVA": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170213 Instagram Stories- How To Gain 2k Followers In 30 Days.md",
+      "sha256": "b7e980ab60d730f978c1edea8f08f72eace8c027577326b52b6c841c78e6801b",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=CmRZfEXJzhc": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170220 This Is How You NETWORK.md",
+      "sha256": "781d02eb93fffe0543ab025684bf5dfcf9893d5708129bff2dd478fe128ee03a",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=Ow5_NlkHvcA": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170301 Aflete - The Start of Something Great.md",
+      "sha256": "0f02daee330823aa3e21b134032a55125ad6b85bff61359d3ac8c450ca11d64e",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=Txt7yA2cZxw": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170304 Amsterdam, Day 2.md",
+      "sha256": "d59ba0b690b23fd3966680f6ed15a693b980227ee2b08b6b0a135629e01f049b",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=qcMl1uGQSJE": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170306 16 Hours In Paris.md",
+      "sha256": "aea4a8d80cc9ba7261968ef67d57aa78b9dd116f43d261a7d252bd90c15b59b5",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=zqcdkxwRVMw": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170308 My Brand.md",
+      "sha256": "b21e5b4a9e24a6c8588b88267eb4ecb1a4e23f560611c66b27d70cfeb1580321",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=sRzmCO1UVqU": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170318 Zhiyun Crane First TEST + Top Tips From A PROFESSIONAL Photographer.md",
+      "sha256": "e4e6c638008232c1a52fc5a4a268c0171afc63cf6c7131490c261c514184794a",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=6qYlHGlKV0Q": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170321 I Get Paid For My Passion.md",
+      "sha256": "94ae827d9ac32e1a120f39390f50b1ab4c605b8bc681a3528400a8fe48569639",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=qfgN6uzwlF4": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170322 This Is How I Train For My Physique - Raw Workout.md",
+      "sha256": "9bb8c9040a465f57c1e47214c9d79648cb3d7576fadc1cedd11da65cc392bddc",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=6A7BTuY-gIA": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170323 I Broke His iPhone.md",
+      "sha256": "968af68d902c128665c30883d6063ee239d750befd2d34f56e4d8a6de757544a",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=L0EhFP27FcU": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170328 I Didn't Believe In Myself.....md",
+      "sha256": "bffc8d01942be181c294c18bb20230680a1846ef09aa086ac4c0dd259fc02ca2",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=DuPmeEn_XYg": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170330 Sony RX100 V Test.md",
+      "sha256": "b7eb029547e0ef5fa4e95323d8213fdb72e930377257ab1947e489901209daf7",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=6VHIBhzleK4": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170423 iPhone 7 抽奖活动！.md",
+      "sha256": "b7cdf04259ed869313346cb78ece6dc5993e637cb6ec8e74e5a48dff8be6ac85",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=ujDJiVpQ520": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170426 iPhone 7 GIVEAWAY WINNER!.md",
+      "sha256": "2ce58d83422dd6a4be3bb5b06135a51926acd624f347708de83d4c48da83f969",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=EwTX6bXOC18": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170429 I had to buy ANOTHER iPhone - Vlog 004.md",
+      "sha256": "4442f097ca94e1162ee28b814a4f39d589884bb2400fff56ea8937e65e6caa9a",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=d3F5jYmtHwo": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170507 Reckless Driving In The Jaguar F-Type - Vlog 008.md",
+      "sha256": "58989eea355f142540fda60a7e86e827326abdcfe7a86f3b96431fde25c8688e",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=H7g5irsij-I": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170518 Ryan Casey Collab - Vlog 012.md",
+      "sha256": "d49d05de1cfa56e485b73adb3c7dd63e81fc6d5453d4ddef1a3c500a24517652",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=dc664cE0sXU": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170527 What Can Happen In A Year.md",
+      "sha256": "3057cd67cc3d34222b9b701714c073270723976042e0f05634580dd2c0ebc38b",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=tzt_M61Aq4E": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170716 3 Things I Learned Making $100,000 by 17 Years Old.md",
+      "sha256": "0d5c1da0d821ff12dc31da3d2f3612c88e154837b9e02fb3850c206e1e8abacc",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=Tsh2FgKwfzw": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170812 Taking my Mom on Dream trip to Paris.md",
+      "sha256": "a08dd4594a2c8e41ca7484c4ce83f0abc63e5e0d0c8c0bdeec5cdd39d0fdcd23",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=WG_LcwBDY4o": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170827 Struggling For Motivation... - Vlog.md",
+      "sha256": "c236a3461af8eb9a4e90aefc2530ee3af9aede49a6b95d32a09b9c08535ef516",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=ayxlAQDkI60": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/170912 How My First Meet-Up Went.... (Lots of Value).md",
+      "sha256": "3536d76623e7522d35bae299d9a1ead59b9b290c6dfd3b2b3a0844c49b43291a",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=QPT85eM_dvY": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/180208 Q&A With my Mom!.md",
+      "sha256": "6b9231cda126a81c265245a5287de476035e727e18303b7fb631bfea5cc5f267",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=aqF1QKY8zPI": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/180307 What's It REALLY Like Making $1000 A Day Online-.md",
+      "sha256": "74e1eced7f2f349965698f1d59b2a32e11177247cb5fd478b717d5527520d8da",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=nRpsriFp2JI": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/180309 I’m Praying For Another Disaster (My Lowest Low).md",
+      "sha256": "9655ac5717f93307fa1b286a5f9c65f490d14a05595985b881b515498a3bad45",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=2BE1WswNjpY": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/180318 3 Reasons Why I Will NEVER Work a 9 - 5 Job.md",
+      "sha256": "edac2576fc308b4bbbadeb2cfca7bfc3680b7742edb6fcf3e728bb51dda7fc02",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=J08uiK9_X50": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/180323 What If I Had To Start ALL OVER- Here's What I'd Do.md",
+      "sha256": "b540e787d4bd389d6958c309d7c726b0e20b0bf5b0457d85a7e001111217f076",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=qzX5G6lgk_0": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/180328 My Goal To Make $1,000,000 In 2018 (I QUIT).md",
+      "sha256": "105afa693b0416f2157ef1257de5246425c94048f8a92d86053b4bcc55871ba6",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=p9T4izfNrp0": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/180402 How To Avoid Being Called A SCAM.md",
+      "sha256": "d277c7877b7854b8fc50a68a2ea763d11e5338a0cbc15ab6f845d9fd1174579f",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=XjhZAzPKif0": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/180404 Beginner's Guide To Meditation.md",
+      "sha256": "833d82f95a29fb78c491232d2df7e0af94c0310e62eaa64a72dcf4da5cd007d9",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=Xa3ZtZsvXVk": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/180607 Meridian Mastermind 2.0 Vlog.md",
+      "sha256": "6baec5699f95abfa6d9bfaa0a7c72e3ba98eef93ed94b7f4fcc92f6d73230ca6",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=QJJEAYHQtaI": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/180704 How To Network With High Level People (Kaizen Cure Preview).md",
+      "sha256": "f6c3bf562c4362381947744ccef5e0caa9e0c27b56df6f1dfc92fbafb0bf2de1",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=H7dnyaWWJk8": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/180930 McLaren, Clothing Line & Charity... Lots of Updates (Marbella Vlog).md",
+      "sha256": "9e4ab496bf37985e83a8ee6ff3ceba283756bffa044e54e021db19c1a7bd443b",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=Dd6egf-0ddc": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/181104 Speaking At High-Level Mastermind & More! (Vlog).md",
+      "sha256": "7f5d0f4eaa42f996b306ae6f6a8de4f790b86d71635f6af248c1b266e3c06dd8",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=48UvYsyC_48": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/190224 The Fall of The Education System (Why De-Centralisation Works).md",
+      "sha256": "b930407525adceb14451b51b5309264f6d86b164e125ac419dfec2015fc4c1f5",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=HeTxXCUzskk": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/190412 Did Making $1,000,000 Change My Life-.md",
+      "sha256": "e5ad1d102776509c9ebf02ace6485871c730bb68a3972cbe181785025145a43a",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=IiyzDKAnIKY": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/190430 The Best Way To Beat Your Competition.md",
+      "sha256": "25eda9dc05ce2112f2948cbe970a98683e5e43131eaf2899d357ca2cc7d0b64c",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=F8ivzcHx4yg": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/190503 Why You Need One Niche, How To Streamline & Setting Expectations Meridian Mastermind Recording.md",
+      "sha256": "9532095b2366cd7b5d91fc3937c62af3895be99d6a40f95403c79250263c9079",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=5axldWG_4Yg": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/191113 RAW- Thank YOU For Helping Us Change The Education System.md",
+      "sha256": "369d6294799f43129386e6c82f2aa80bcf11246e215499d986cfd329c5a6438c",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=qNv0_48lLDk": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/191128 Introducing GADZHI.md",
+      "sha256": "68819c8d76d816b02da1f9565ed92c071324c2d10a3b544abe9947135d1cbab8",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=pB9jHcrx1RM": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/191208 Detoxing Your Way To 6-Figures (Collab W- My Detox Coach).md",
+      "sha256": "addd74cb9c4a0160a515c548916d361225a0cd48061bc3fe3155ae1460928462",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=IhNkLbbzR_s": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/191211 My THREE BIG Regrets From 2019....md",
+      "sha256": "92539bf032c4ac697820f55f5723693f29451316424d6a45f873e0e568527e8b",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=2XqKSTufevE": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/191215 Kindle VS Books.md",
+      "sha256": "eb2e84ba037205487ad9331dad1f0581137d5981ae0bfe17326d6e6d00683ef9",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=VTJmwuDoSxA": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/200112 My 2020 Goals REVEALED.md",
+      "sha256": "02ca728adc1e44babcdef89d893d6f645b41854a626ba9e893ee4ad33cdb7ed1",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=MmKqfMSJ3pM": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/200322 Q&A - Gurus, Starting From Scratch & Being Blunt.md",
+      "sha256": "dee68d85730c8d7482f04f75673e0b0877e24553655f0e68afa02b7ba988f85d",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=t_SB7YhHHwo": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/200324 10 Things Iman Gadzhi Can't Live Without.md",
+      "sha256": "9e1d237bc1751f5619324b85e4e0883781081c8f4ca208308f80ad8e4b0a9b70",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=HcAkXFfPLIw": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/200328 Luxury Cape Town Villa Tour.md",
+      "sha256": "d2a451d83f97f5fd161f28a4fa244d00edf1185f623024f293747f44e38fa9ff",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=Pr7ntYWTz24": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/200423 Ultimate Facebook Ads Training 2020 - Beginner's Guide to Facebook Advertising.md",
+      "sha256": "67a5b51669e6d96ff346ad9093806ddf58d9d6765fcd850814e8b3c3dc7b60e5",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=o1pC_xvO8t8": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/200601 Oura Ring 2 - One Year Honest Review.md",
+      "sha256": "375994934d99e78471813da38eb37b71d15b2f1c53d8492b25334640f2d5b7bd",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=lwvpEG82vHY": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/200714 Iman Gadzhi - On a Mission to Reform the Education System.md",
+      "sha256": "b3030c4a462054b4f90a5b6cfd6583e57c4c80977dba626916c98cce933e0a36",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=WbL5IV1yoiw": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/200806 Why Tesla DOESN’T Advertise (Elon Musk's Secret).md",
+      "sha256": "7c70cd382d301aa6d3a38c28d5306280f96141ed132724f04a16591b694e607d",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=5PbftVsuWIw": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/200924 Burberry Did THIS-!.md",
+      "sha256": "ccc6cca490caac811cb6c82fc679fda7c576b6902e76a8cd33cbab219098fe43",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=FuNcppDpMpU": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/201029 I Took Cold Showers For 30 Days..md",
+      "sha256": "448a9ea470c49ab17cc09f3b91ab3b1ff2a3236b543ebe3bce614bd72e4d556d",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=lyYDasJOjDw": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/201119 How Making My First $1,000,000 At 18 Changed Me (In My Teens).md",
+      "sha256": "a822f71e5b586601eb4c6b5437ac90e64612577fdc8273b35b522013676cdda5",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=zGkt_dfnC7c": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/201223 I Ran A Marathon With 14 Days Prep... Here's What Happened....md",
+      "sha256": "191fc424359fd43c297096c025ac5e8575472d82793b1c7e1e5a1f55b36253ec",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=P_Y33blcRFI": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/210204 I Bought a $100,000 Rolex Platinum Daytona (At 21 Years Old).md",
+      "sha256": "ee3c017f852d2cf0bca26c62391563841d8764b50357d692b180a73dd3e7cdde",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=_TrOjfJ_Mvw": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/210527 Iman Gadzhi - 10 Things He Can't Live Without.md",
+      "sha256": "6a77f2bfe789f9dd9142238b7ea59084d7daedb8f19904f85d17f41e77cfe03b",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=rdWgL2yAyc0": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/210701 Q&A - I'm Leaving London....md",
+      "sha256": "36ce38f37be1eaa764c9db02e5255750819f4494f538b8fbf21791705771cf4f",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=wiyNfNvM8Ng": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/210805 I Learned This After Making $10,000,000 by 21 Years Old.md",
+      "sha256": "ec40872cc98bdf94bf9e4f01a6a950fa77988892668fe9dff6a014485d8561f2",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=wovNPeK-JpA": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/210819 Unboxing a $150,000 Patek Philippe.md",
+      "sha256": "a04a6072fae430f0af9f0bebe67f6dc3449996f203404c3062b0c2b8e2a0de97",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=XfwUDljlI8w": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/210909 3 Books That Changed My Life.md",
+      "sha256": "6fe4ddf352c23fa9f6b8a269a89a77f568b458c324cd66073e4caa56eadecfe2",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=CFHP3m7G9pg": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/211111 My $2,500,000 Dubai House.md",
+      "sha256": "f40f9e263387bca2a96d17b3d8c80508a187948530b2fb6180395b04c801ac1c",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=8I9jbS4_GxE": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/220120 Facebook Ads for Beginners (2024 Tutorial).md",
+      "sha256": "fcc8158670cb125069c13d42ff6aba05eb408932d5b8b68eb72bcd743d4913ab",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=hWeeQjd7er4": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/220621 Making $100,000 online is SIMPLE (But not easy).md",
+      "sha256": "ca332b3a1f5769067e668ec3d32a5b0e91ad6928b1aa3c4797e7a89ff0d8c417",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=uHd6efkGYXE": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/220722 I made $100M online and recorded EVERYTHING.md",
+      "sha256": "06d16f441358d09b44e386a04ab76c8cbf248b82200d8e7646431c9af746eab4",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=GougbcKSLrg": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/221004 Do THIS if You're BROKE.md",
+      "sha256": "b3d36783e0e8ca63576b66e3626a95c9a8fc5bd7cfb976b95f0e2c857ce7dc55",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=Y_mpk6Vwle0": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/221019 i never followed my passion... and neither should you..md",
+      "sha256": "a93678efdd8e35920d8a2887cfb98601c88ca3bd524b1dfdd1c7ea08c9d7bb5c",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=RrO_ahijc4g": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/221107 5 Traits of The Top 1% Man.md",
+      "sha256": "6bae8b5bf56bfdd9d56999aa7cfbd0cd1da497e513f9afd19a784f67e4484523",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=L_s4wph_jE0": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/221220 Smartest Route To $10,000-Month In 2026.md",
+      "sha256": "76c9ade0631ccd229232e94cb34f71fc1c0fa133d0d0e303cbee531258c69aa0",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=veA54EmA6CQ": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/230307 Answering Uncomfortable Questions With My Personal Assistant.md",
+      "sha256": "63080d50cd1af5544062e38672ad85861e2308c1aef05469d1b0505696fea361",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=mclu8iWGikQ": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/230322 Young Millionaire's Top 10 Essentials (Iman Gadzhi).md",
+      "sha256": "c7a8ffa7e9bb5ba6ebd68b713381f291fac5b6dc2f43b953470f17f958758161",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=UgAEuad6rUw": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/230620 I’m Buying My First Supercar….md",
+      "sha256": "78c55268643bbc5acfa98721c48e7d4da43d79fb1672842a8b64acc18dbb5e95",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=H8GWnrVQBt4": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/230731 Day In The Life of A Young Millionaire In London.md",
+      "sha256": "cbce38b0f7910010ba964db7831772ca8cb240e267f3861c9ec7c14f71652907",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=LXnf0MgkQdY": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/230829 i bought a SUPERCAR... And gave it AWAY..md",
+      "sha256": "2e283c3549c0007d8fabdfcdd77440d591408806b230e12279d6a0665ff5a363",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=CYG5E8-DUQc": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/230912 如果你年轻又穷，就试试这个.md",
+      "sha256": "9b2d15803460429038f1240ac0f761f02ec5b2a92cbe6a86f70968139c0f81a0",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=2ndR29cxdaQ": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/230927 Buying a $30M Private Jet at 23..md",
+      "sha256": "2a64083d3a6d8fc3c92b7b6d0366dcaebd2e58d14d1583678cf68674fc613068",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=zRcLoPYxZFA": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/231003 Iman Gadzhi's INSANE $3,000,000 Watch Collection.md",
+      "sha256": "4e9a06971563080ca74a91202ca782cfadf897eaaee524cccfe2f4f6954e6633",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=QLGf4M3n_c0": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/231122 I Spent $592,000 On Cars In 1 Week..md",
+      "sha256": "b89d7104223d9e788f4dfa927a8d67892189b5a1c5429984475231faa1f406f6",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=wnhU6hj0QZE": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/240130 I Ran 3 Marathons In 7 Days.md",
+      "sha256": "9128ebb8c3865a689e4183c60ac193bea5f4757e4dc8958b127394e0c57dde5f",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=rhM0mNcRuXM": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/240319 I let Hasbulla drive my Porsche GT3....md",
+      "sha256": "69e4903bc12c94cae10059f4c46ec592f682c9d3a00bcb7c86177306ad8ed9a7",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=-AC95nxIe9Y": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/240403 Iman Gadzhi Answers Personal Questions w- Assistant.md",
+      "sha256": "4bfbe71cfe33c52a26fa539b4e3fb7c3b5dbdecc35eab3091cfc8fcc16920372",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=as5OXeszE_s": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/240813 The Blueprint To Go From $0 To $1,000,000.md",
+      "sha256": "e679d9a3802b5f55bad8a2663440a471bc280aba6d5d13ea7ef29124a6a76435",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=5pAQcC9YniM": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/250225 2026年如何从零开始打造个人品牌（分步指南）.md",
+      "sha256": "806b790f871e5e712ef1b50584be318620a433757a34870bdea96e7dc84aa35e",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=8HZ2PuECPbY": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/250407 I just became Co-Owner of Whop....md",
+      "sha256": "4da44d929ed5399b7869781e24a12d523b4594f8a0722b3f4c6a3dc53a46e43f",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=HgORJd9rNxw": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/251030 Day In The Life of a Future Billionaire In NYC.md",
+      "sha256": "3cae15042aa66e689fe590bf8b32eb4cb70e58273a930570a234b41094b48ef8",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=H895ZcG13Hg": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/251222 消失三个月，归来焕然一新.md",
+      "sha256": "6c1514ac6704d2f529c0a65404501d9c05dfa6637777b689c5ba08f50c8d3e0d",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=pe9ZXIwMBBM": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/260104 我记录了自己从一无所有至今的整个人生.md",
+      "sha256": "31bce7c959f6a42b5dc3d093025e788900c6b744593045e3709236511ccd64b1",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=dRVUVBd8FJo": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/260211 Day In The Life of A Future Billionaire.md",
+      "sha256": "1990d6b3330407e32c6a5b20f568c4df13cb3377a6998b4b20859b16f6d21d05",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=70VdZlYh8WI": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/260303 我希望早点读到的7本书.md",
+      "sha256": "75cf97246c833e7bedd100c638022d0e0e6987cd9946d2a9f91ccbdbeb7f36bf",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=1QBBldKX4k8": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/260325 当你感觉什么都不想做时该怎么办.md",
+      "sha256": "9f4ed73a74bfa8a0d0f65eb4eeb00833541fbd166b758c084bdbdc4277198f51",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=9CjCs0q6XmY": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/260702 If I Was Broke In My 20s, Here's What I'd Do.md",
+      "sha256": "41c4067d2f5e3b8a53d1eb3caf533c024177ff6b26fd2ec1779f5f40d41d44a8",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=E9RgVuiaZxg": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生故事与生活/260811 我终于可以回应那些传闻了…….md",
+      "sha256": "187909d0fbc57ed66fbd30e947a0483ec9c7f589c5cb0d1bd4c94fce4cb2e774",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=vOBKA8n15vg": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/261028 如何用 Higgsfield 每月赚 1 万美元（无需经验）.md",
+      "sha256": "1ef279a93b72d239004c8b4b5ae8d21025e3abbe38bb13e3c93f0edf6d389ba9",
+      "atoms": 17
+    },
+    "https://www.youtube.com/watch?v=6BiKY7xuLp8": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/261102 年轻百万富翁 VS 老牌百万富翁：一场残酷的金钱辩论.md",
+      "sha256": "5edf835ee12fdef5b4e587209bdab0eba0f93f72a7cd070fc299fd388558e037",
+      "atoms": 25
+    },
+    "https://www.youtube.com/watch?v=wbPsAPX-YIw": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/261107 我们一起直播开启日赚373 美元的副业［限时回放］.md",
+      "sha256": "770f5d0bb94112bcb96543fa087ba6774174bca778f71aa573e5d77f18e83b14",
+      "atoms": 31
+    },
+    "https://www.youtube.com/watch?v=z4XJrm4G0x0": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/261108 懒人AI副业，月入11,290美元【限时回放】.md",
+      "sha256": "e070c814ae5a4419f3d4c4afd26a7cadb7f6cea5d5e35799ef19f189f8ab21d6",
+      "atoms": 43
+    },
+    "https://www.youtube.com/watch?v=nDHORhYYNQU": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/261109 看我1小时内搭起一套AI赚钱生意【回放】.md",
+      "sha256": "0d9ff4d7688a2b9bab8d2b35d56b3d17f82432aac8146d065ee2f3048dedc3c4",
+      "atoms": 39
+    },
+    "https://www.youtube.com/watch?v=P8KnHi864Ks": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/261110 新手如何在网上做生意？这才是最靠谱的方法【回放】.md",
+      "sha256": "904d6bae73ec857c25b7a488fc8662f4a6b80af8eb8bea15215ce9df12900619",
+      "atoms": 18
+    },
+    "https://www.youtube.com/watch?v=9yWJgrInndg": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/261125 赚到钱后，尽快升级这 7 样东西.md",
+      "sha256": "4357f1baa6d67b8bb7ea72d226063afce4e1fe9716e6119edb4eb6b1dc42b242",
+      "atoms": 6
+    },
+    "https://www.youtube.com/watch?v=6o5RTTWlwMQ": {
+      "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/261202 27分钟浓缩10000小时的AI学习（从入门到精通）.md",
+      "sha256": "bcd3c9c370e0b890d7e5cb8378a31ff6da2c27538e631476bdd037c717dbf26c",
+      "atoms": 10
+    }
+  }
+}
