@@ -1,12 +1,12 @@
 {
-  "after": 923,
+  "after": 934,
   "unique_sources": 824,
   "extraction": "ckw-initial-source-v1",
   "files": [
     {
       "file": "atoms.jsonl",
-      "bytes": 1299909,
-      "sha256": "37d251275a73a911890edae12a258106ed7d6c8ff7abad144ce3085d5153dbe4"
+      "bytes": 1316644,
+      "sha256": "e6cdeb96b2c2aea6232fec633c6946fc2aff07d8e738f91571b47c7651109ad7"
     },
     {
       "file": "atoms_2016Q1.jsonl",
@@ -225,8 +225,8 @@
     },
     {
       "file": "atoms_2026Q4.jsonl",
-      "bytes": 227999,
-      "sha256": "b97ebd154a02629b156a0f5aaf96c644fac96997da20f69ad01aa52fa19fcf95"
+      "bytes": 244734,
+      "sha256": "95af90df40b16e6c1b1ce588c50489b9f4878eb32a80e8f409c42c8f50a332d1"
     }
   ]
 }

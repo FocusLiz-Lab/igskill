@@ -1560,6 +1560,11 @@
       "source_path": "youtube_transcript/❶ 视频转录02 商业增长与财富/261202 27分钟浓缩10000小时的AI学习（从入门到精通）.md",
       "sha256": "bcd3c9c370e0b890d7e5cb8378a31ff6da2c27538e631476bdd037c717dbf26c",
       "atoms": 10
+    },
+    "https://www.youtube.com/watch?v=VspUM190O78": {
+      "source_path": "youtube_transcript/❶ 视频转录03 自律效率与成长/261210 消失90天，归来脱胎换骨.md",
+      "sha256": "2324b37dc0255f6ddb89104b6fb384664b3cbd3e2935f1405314b8bb0096b32c",
+      "atoms": 11
     }
   }
 }
